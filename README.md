@@ -7,6 +7,19 @@ ROJX Agent is a local-first desktop network asset inventory and software vulnera
 - [معلومات المنتج (العربية)](https://vul.rojx.com/agent/ar/)
 - [ROJX](https://rojx.com/)
 
+## Current release — v1.4.0
+
+[Release notes and all assets](https://github.com/waelbeso/rojx-agent-public/releases/tag/v1.4.0)
+
+| Platform | Installer | Detached signature |
+| --- | --- | --- |
+| Windows x64 | [Download](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-Setup-1.4.0.exe) | [OpenPGP](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-Setup-1.4.0.exe.asc) |
+| macOS Intel x64 | [Download](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-macOS-Intel-1.4.0.dmg) | [OpenPGP](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-macOS-Intel-1.4.0.dmg.asc) |
+| macOS Apple Silicon | [Download](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-macOS-AppleSilicon-1.4.0.dmg) | [OpenPGP](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-macOS-AppleSilicon-1.4.0.dmg.asc) |
+| Linux x64 | [Download](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-Linux-1.4.0.AppImage) | [OpenPGP](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-Agent-Linux-1.4.0.AppImage.asc) |
+
+[SHA-256 manifest](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/SHA256SUMS.txt) · [Manifest signature](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/SHA256SUMS.txt.asc) · [Public signing key](https://github.com/waelbeso/rojx-agent-public/releases/download/v1.4.0/ROJX-PUBLIC-KEY.asc)
+
 ## Installer formats
 
 | Platform | Architecture | Installer |
