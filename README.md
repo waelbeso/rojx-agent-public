@@ -1,11 +1,15 @@
 # ROJX Agent — Official distribution
 
-ROJX Agent is a local-first desktop network asset inventory and software vulnerability intelligence client. This repository is the public distribution channel for official ROJX Agent installers, detached OpenPGP signatures and signed SHA-256 manifests. Application source code, private keys, internal configuration and customer information are not distributed here.
+ROJX Agent is a local-first desktop workspace for digital asset vulnerability management and software vulnerability intelligence. This repository is the public distribution channel for official ROJX Agent installers, detached OpenPGP signatures and signed SHA-256 manifests. Application source code, private keys, internal configuration and customer information are not distributed here.
 
 - [Official downloads and release notes](https://github.com/waelbeso/rojx-agent-public/releases)
 - [Product information (English)](https://vul.rojx.com/agent/en/)
 - [معلومات المنتج (العربية)](https://vul.rojx.com/agent/ar/)
 - [ROJX](https://rojx.com/)
+
+## Commercial launch — 20 December 2026
+
+ROJX Vulnerability Intelligence and ROJX Agent v1.4.0 are commercially available. Read the [official launch announcement and release verification results (English / العربية)](LAUNCH-2026-12-20.md). [Plans and pricing](https://vul.rojx.com/pricing/en/).
 
 ## Current release — v1.4.0
 
